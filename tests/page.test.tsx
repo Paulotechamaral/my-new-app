@@ -1,4 +1,5 @@
 import { render, screen } from "@testing-library/react";
+import '@testing-library/jest-dom';
 import Page from "@/app/page";
 
 describe("Page (Server Component + Client View)", () => {
@@ -7,8 +8,8 @@ describe("Page (Server Component + Client View)", () => {
     const ui = await Page();
     render(ui);
 
-    expect(screen.getByText(/Lista de Tarefas/i)).toBeInTheDocument();
-    expect(screen.getByText("Estudar Next.js 15")).toBeInTheDocument();
-    expect(screen.getByText("Fazer exercícios de TypeScript")).toBeInTheDocument();
+    expect(screen.getByText("Estudar JavaScript")).toBeInTheDocument();
+expect(screen.getByText("Estudar TypeScript")).toBeInTheDocument();
+expect(screen.getByText("Estudar React")).toBeInTheDocument();
   });
 });

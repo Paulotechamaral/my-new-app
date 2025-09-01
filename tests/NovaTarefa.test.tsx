@@ -1,7 +1,6 @@
 import { render, screen, fireEvent } from "@testing-library/react";
 import NovaTarefa from "../components/NovaTarefa";
 import { adicionarTarefa } from "../lib/tarefas";
-// Remove node:test import; Jest provides describe/it globally
 
 //Evita mexer na "API" real durante o teste
 jest.mock("../lib/tarefas", () => ({
